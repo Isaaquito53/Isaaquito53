@@ -15,6 +15,11 @@ I am interested in computer graphics, algorithms, video game development, comput
 
 ## My projects:
 
+### [Gryphus](https://github.com/Isaaquito53/Gryphus)
+This is a 3D tool to create graphs, made in C++ using [Another Vulkan Base](https://github.com/Isaaquito53/Another-Vulkan-Base). It does not solve any problem specifically, but is a good use as a test of my Vulkan Base and to understand the computational representation of a graph. The connections are implemented with bezier curves, so that is a plus :D. Also, I made the Gryphus logo with Gryphus itself:
+
+<img width="915" height="211" alt="image" src="https://github.com/user-attachments/assets/a8748cc4-3a27-4512-8f83-f679d09822ea" />
+
 ### [Another Vulkan Base](https://github.com/Isaaquito53/Another-Vulkan-Base)
 This is **Another Vulkan Base** made in C++. I created this project because I wanted to have my own Vulkan Base to implement differents things. In this repo you can find an example where you can add and remove instances of a 3D geometry. You can also generate *3D fractal canopies*:
 
