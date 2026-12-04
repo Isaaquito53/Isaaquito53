@@ -25,6 +25,11 @@ This is **Another Vulkan Base** made in C++. I created this project because I wa
 
 <img width="1920" height="1017" alt="Vulkan app 23_10_2026 18_03_05" src="https://github.com/user-attachments/assets/38be0f25-84ba-45b0-b3e8-ec12103f1806" />
 
+### [shadeV](https://github.com/Isaaquito53/shadeV)
+A Windows app to cook your own shaders and update values and changes in real time. Made using Godot Engine. You can load, save and change shaders. You can also download it on https://izzqy.itch.io/shadev. Here you can see the kind of things you can create using **shadeV**, for example a wave editor:
+
+https://github.com/user-attachments/assets/0e2b456d-bb29-4c23-ba76-6bd20bc78940
+
 ### [Test_OpenGL](https://github.com/Isaaquito53/Tests_OpenGL)
 This is my personal OpenGL repo, where I learned how to create a GLFW and OpenGL context and user interface with ImGUI and C++. There you can find some tests I created to learn some things about 3D graphics, physics and shaders. The following image shows the physics test (green cubes are colliding):
 
