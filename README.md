@@ -30,6 +30,11 @@ A Windows app to cook your own shaders and update values and changes in real tim
 
 https://github.com/user-attachments/assets/0e2b456d-bb29-4c23-ba76-6bd20bc78940
 
+### [ShaderTry](https://github.com/Isaaquito53/ShaderTry)
+It would be something like the premature and C++ version of shadeV. I made it just to try to replicate ShaderToy using Vulkan for the first time.
+
+<img width="958" height="964" alt="ShaderTry" src="https://github.com/user-attachments/assets/b404f145-d315-4cb4-b334-067b63a35c02" />
+
 ### [Test_OpenGL](https://github.com/Isaaquito53/Tests_OpenGL)
 This is my personal OpenGL repo, where I learned how to create a GLFW and OpenGL context and user interface with ImGUI and C++. There you can find some tests I created to learn some things about 3D graphics, physics and shaders. The following image shows the physics test (green cubes are colliding):
 
